@@ -1,0 +1,72 @@
+body {
+  font-family: "Open Sans", sans-serif;
+  color: #0c0c0c;
+  background-color: #ffffff;
+  overflow-x: hidden;
+}
+
+.cursive-font {
+  font-family: "Dancing Script", cursive;
+}
+
+.hero-section {
+  position: relative;
+  height: 100vh;
+  background: 
+    linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), /* затемнення */
+    url("https://static.nv.ua/shared/system/MediaPhoto/images/000/069/763/original/193b6ef391dd1efafd6a0cc60c9011db.png?q=85&stamp=20210115104556&f=webp");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.hero-section .content {
+  z-index: 2;
+  position: relative;
+} 
+
+.navbar-nav .nav-link.active,
+.navbar-nav .nav-link:hover {
+  color: #ffbe33 !important;
+}
+
+.offer-image {
+  width: 250px;
+  height: 190px;
+  transition: transform 0.3s ease;
+}
+
+.offer-image:hover {
+  transform: scale(1.1);
+}
+
+.accordion-button {
+  background-color: #222831;
+  color: #fff;
+}
+
+.accordion-button:focus {
+  box-shadow: none;
+}
+
+.accordion-button:not(.collapsed) {
+  background-color: #ffbe33;
+  color: #fff;
+}
+
+.accordion-button::after {
+  filter: brightness(0) invert(1);
+}
+
+.accordion-body {
+  background-color: #222831;
+  color: #fff;
+}
+
+#backToTopBtn {
+  background-color: #ff5733;   
+  border: none;
+}
+#backToTopBtn:hover {
+  background-color: #5f1200;   
+}
